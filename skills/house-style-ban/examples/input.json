@@ -1,0 +1,9 @@
+{
+  "required_term": "invoice",
+  "banned": [
+    "delve",
+    "leverage",
+    "unlock"
+  ],
+  "draft": "Check the invoice before you send it."
+}
